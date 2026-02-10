@@ -1,0 +1,829 @@
+{
+  "admins": [
+    {
+      "username": "admin",
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9"
+    }
+  ],
+  "students": [
+    {
+      "roll": "1001",
+      "name": "Prakhar Srivastava",
+      "password": "aa4dd161368601247932398ae2b8652ef7a19230e13df49175a603380afb666f"
+    },
+    {
+      "roll": "1005",
+      "name": "Rishi Bose",
+      "password": "aa4dd161368601247932398ae2b8652ef7a19230e13df49175a603380afb666f"
+    },
+    {
+      "roll": "1007",
+      "name": "Shivam Kumar",
+      "password": "aa4dd161368601247932398ae2b8652ef7a19230e13df49175a603380afb666f"
+    },
+    {
+      "roll": "1009",
+      "name": "Rohit",
+      "password": "aa4dd161368601247932398ae2b8652ef7a19230e13df49175a603380afb666f"
+    },
+    {
+      "roll": "1008",
+      "name": "Rohit Raj",
+      "password": "aa4dd161368601247932398ae2b8652ef7a19230e13df49175a603380afb666f"
+    },
+    {
+      "roll": "1011",
+      "name": "Abhishek Tiwari",
+      "password": "aa4dd161368601247932398ae2b8652ef7a19230e13df49175a603380afb666f"
+    }
+  ],
+  "tests": [
+    {
+      "id": 1,
+      "title": "Data Structures",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the time complexity of binary search on a sorted array?",
+          "options": [
+            "O(n)",
+            "O(log n)",
+            "O(1)",
+            "O(n log n)"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "In a doubly linked list, which fields does each node typically contain?",
+          "options": [
+            "Data and next pointer",
+            "Data, next pointer, and prev pointer",
+            "Data and prev pointer",
+            "Data and a random access index"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 3,
+          "question": "Which data structure follows Last In, First Out (LIFO) order for its elements?",
+          "options": [
+            "Queue",
+            "Stack",
+            "Graph",
+            "Tree"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "For a binary search tree, which traversal yields keys in non-decreasing order?",
+          "options": [
+            "Pre-order traversal",
+            "In-order traversal",
+            "Post-order traversal",
+            "Level-order traversal"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "What is the time complexity of searching in a balanced binary search tree (e.g., AVL tree) with n nodes?",
+          "options": [
+            "O(n)",
+            "O(log n)",
+            "O(1)",
+            "O(n log n)"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 6,
+          "question": "Which hashing technique resolves collisions by maintaining a list (chain) of entries for each bucket?",
+          "options": [
+            "Linear probing",
+            "Separate chaining",
+            "Double hashing",
+            "Quadratic probing"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Which representation is usually more space-efficient for storing a sparse graph?",
+          "options": [
+            "Adjacency matrix",
+            "Adjacency list",
+            "Edge list",
+            "Incidence matrix"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 8,
+          "question": "Which graph traversal explores vertices level by level?",
+          "options": [
+            "Depth-first search",
+            "Breadth-first search",
+            "Topological sort",
+            "Dijkstra's algorithm"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 9,
+          "question": "Which data structure allows insertion and deletion of elements at both ends?",
+          "options": [
+            "Stack",
+            "Queue",
+            "Deque",
+            "Linked list"
+          ],
+          "correct": 3
+        },
+        {
+          "id": 10,
+          "question": "Which data structure is typically used to implement a priority queue?",
+          "options": [
+            "Hash table",
+            "Binary search tree",
+            "Heap",
+            "Graph"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Environmental Science",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which gas is the most significant greenhouse gas emitted by human activities?",
+          "options": [
+            "Water vapor",
+            "Carbon dioxide",
+            "Methane",
+            "Nitrous oxide"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "What is the primary source of methane in the atmosphere?",
+          "options": [
+            "Combustion of fossil fuels",
+            "Enteric fermentation in ruminant animals",
+            "Plants respiration",
+            "Sea spray"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 3,
+          "question": "Which practice helps conserve soil and prevent erosion the most?",
+          "options": [
+            "Monoculture",
+            "Contour plowing",
+            "Deforestation",
+            "Overgrazing"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "Which renewable energy source has the largest installed capacity globally?",
+          "options": [
+            "Solar photovoltaic",
+            "Wind",
+            "Hydroelectric",
+            "Geothermal"
+          ],
+          "correct": 3
+        },
+        {
+          "id": 5,
+          "question": "What two criteria define a biodiversity hotspot?",
+          "options": [
+            "Species richness and low human impact",
+            "Endemic plant species count and habitat loss threshold",
+            "Presence of keystone species and protected status",
+            "High primary productivity and rainfall"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 6,
+          "question": "Which process removes CO2 from the atmosphere and stores it in plants?",
+          "options": [
+            "Respiration",
+            "Photosynthesis",
+            "Combustion",
+            "Decomposition"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Which international agreement aims to reduce greenhouse gas emissions and was signed in 1997?",
+          "options": [
+            "Kyoto Protocol",
+            "Montreal Protocol",
+            "Paris Agreement",
+            "Rio Declaration"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "Which nutrient is often the limiting factor for plant growth in terrestrial ecosystems?",
+          "options": [
+            "Nitrogen",
+            "Phosphorus",
+            "Potassium",
+            "Calcium"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "What is the term for the gradual increase in Earth's average surface temperature due to human activities and natural factors?",
+          "options": [
+            "Global warming",
+            "Global dimming",
+            "Ozone depletion",
+            "Thermal inversion"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "Which ecosystem service includes pollination of crops by insects?",
+          "options": [
+            "Provisioning",
+            "Regulating",
+            "Supporting",
+            "Cultural"
+          ],
+          "correct": 3
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Operating System",
+      "duration": 15,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which term best describes the ability of an operating system to run more than one process at the same time, giving the illusion of parallelism on a single-core or multi-core system?",
+          "options": [
+            "Multitasking",
+            "Telecommunication",
+            "Batch processing",
+            "Spooling"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "In virtual memory, which technique maps logical pages to physical frames and eliminates external fragmentation?",
+          "options": [
+            "Paging",
+            "Swapping",
+            "Contiguity",
+            "Compaction"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "Which CPU scheduling algorithm is non-preemptive and selects the process with the smallest CPU burst time first?",
+          "options": [
+            "Round Robin",
+            "Shortest Job First (Non-preemptive)",
+            "Shortest Remaining Time First",
+            "FCFS"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "Which of the following is not a necessary condition for a deadlock?",
+          "options": [
+            "Mutual exclusion",
+            "Preemption",
+            "Circular wait",
+            "Hold and wait"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 5,
+          "question": "Which synchronization primitive guarantees mutual exclusion for a critical section?",
+          "options": [
+            "Mutex",
+            "Scheduler",
+            "IRQ",
+            "Virtual memory"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 6,
+          "question": "In a simple file system, which allocation strategy stores the address of the next block in the current block, allowing non-contiguous block allocation?",
+          "options": [
+            "Contiguous allocation",
+            "Linked-list allocation",
+            "Indexed allocation",
+            "Clustering"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "What is the primary purpose of a translation lookaside buffer (TLB) in a CPU's memory management unit?",
+          "options": [
+            "Improve I/O throughput",
+            "Cache virtual-to-physical address translations",
+            "Schedule processes",
+            "Manage page replacement algorithms"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Cybersecurity",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is phishing?",
+          "options": [
+            "A technique used to deceive people into revealing sensitive information by pretending to be a legitimate entity.",
+            "A method of encrypting data to protect privacy.",
+            "A type of firewall that filters traffic at the network edge.",
+            "A secure method for storing passwords."
+          ],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "Which authentication method provides the strongest assurance of user identity?",
+          "options": [
+            "Password alone",
+            "Security questions",
+            "Multi-factor authentication using something you know, something you have, and something you are",
+            "IP address-based access"
+          ],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "What is a zero-day vulnerability?",
+          "options": [
+            "A vulnerability publicly disclosed and patched",
+            "A vulnerability exploited before the vendor knows and before a patch exists",
+            "A malware that self-replicates quickly",
+            "A server misconfiguration"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "Which protocol is commonly used to securely browse the web?",
+          "options": [
+            "HTTP",
+            "FTP",
+            "HTTPS",
+            "SSH"
+          ],
+          "correct": 3
+        },
+        {
+          "id": 5,
+          "question": "What is ransomware?",
+          "options": [
+            "A type of malware that locks files and demands payment for their release",
+            "A technique to test user awareness",
+            "A firewall configuration",
+            "A backup strategy"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 6,
+          "question": "What does MFA stand for?",
+          "options": [
+            "Managed File Access",
+            "Multi-Factor Authentication",
+            "Multi-Frame Authorization",
+            "Major File Archivist"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 7,
+          "question": "Which of the following is a best practice for password hygiene?",
+          "options": [
+            "Use a single password across multiple sites",
+            "Store passwords in plaintext in a notebook",
+            "Use unique, long passwords and a password manager",
+            "Reuse simple passwords"
+          ],
+          "correct": 3
+        },
+        {
+          "id": 8,
+          "question": "What is a DDoS attack?",
+          "options": [
+            "An attack that steals credentials",
+            "An attempt to crash a system by overwhelming it with traffic from many sources",
+            "An attack that encrypts data for ransom",
+            "A man-in-the-middle attack on a Wi-Fi network"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 9,
+          "question": "Which of the following is a non-technical cybersecurity control?",
+          "options": [
+            "Patch management",
+            "Security awareness training",
+            "Malware scanning",
+            "Firewall configuration"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 10,
+          "question": "What is a VPN primarily used for?",
+          "options": [
+            "To increase browsing speed",
+            "To securely encrypt traffic and extend a private network over the public Internet",
+            "To block malware",
+            "To monitor employee activity"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Internet of Things",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which statement best defines the Internet of Things (IoT)?",
+          "options": [
+            "A network of physical devices embedded with sensors, software, and connectivity that enables them to collect and exchange data.",
+            "A social media platform for devices.",
+            "A cloud storage service.",
+            "A type of autonomous vehicle."
+          ],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "Which communication protocols are commonly used in IoT?",
+          "options": [
+            "MQTT",
+            "HTTP",
+            "CoAP",
+            "All of the above"
+          ],
+          "correct": 4
+        },
+        {
+          "id": 3,
+          "question": "IoT security commonly suffers from which of the following vulnerabilities?",
+          "options": [
+            "Using default credentials across devices",
+            "Mandatory regular firmware updates",
+            "End-to-end encryption by default on all sensors",
+            "Strong hardware encryption chips in every device"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "Which are typical layers in a common IoT architecture?",
+          "options": [
+            "Perception, Network, Processing, Application",
+            "Sensing, Transmission, Display, Analytics",
+            "Data Collection, Storage, Visualization, Monetization",
+            "Input, Processing, Output, Feedback"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "Edge computing in IoT helps primarily by what effect?",
+          "options": [
+            "Increasing dependency on centralized cloud data centers",
+            "Reducing latency and bandwidth by processing near the data source",
+            "Eliminating the need for sensors",
+            "Replacing all network infrastructure with wireless"
+          ],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Java",
+      "duration": 10,
+      "questions": []
+    },
+    {
+      "id": 8,
+      "title": "Discrete Mathematics",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "question": "In propositional logic, if P → Q and Q → R, which statement is always true?",
+          "options": [
+            "P → R",
+            "Q → P",
+            "R → P",
+            "P ∧ Q → R"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 2,
+          "question": "The power set of a set with n elements contains how many elements?",
+          "options": [
+            "2^n",
+            "n^2",
+            "n!",
+            "2n"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 3,
+          "question": "A connected undirected graph with n vertices and exactly n-1 edges is necessarily a tree.",
+          "options": [
+            "True",
+            "False",
+            "True only if n>1",
+            "True only if the graph has a cycle"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 4,
+          "question": "Which expression gives the number of k-element subsets of an n-element set when order does not matter and repetition is not allowed?",
+          "options": [
+            "nCk",
+            "nPk",
+            "n!/(n-k)!",
+            "n^k"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "For positive integers a and b, lcm(a,b) * gcd(a,b) = a * b. This statement is:",
+          "options": [
+            "Always true",
+            "Always false",
+            "True only when a = b",
+            "True only when a and b are coprime"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 6,
+          "question": "An infinite set has the same cardinality as one of its proper subsets. True or False?",
+          "options": [
+            "True",
+            "False",
+            "Sometimes",
+            "Only for countable sets"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "A function f: A → B is injective if and only if which condition holds?",
+          "options": [
+            "f(a1) = f(a2) implies a1 = a2",
+            "f(a) = b has no solution",
+            "There exists b in B not in the image of f",
+            "For every b in B there exists a in A with f(a) = b"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "In any finite graph, the sum of the degrees of all vertices equals:",
+          "options": [
+            "2|E|",
+            "|V|",
+            "|E|/2",
+            "|V| + |E|"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 9,
+          "question": "Let !n denote the number of derangements of n items. Which statement is true as n grows large?",
+          "options": [
+            "!n = n!/e exactly",
+            "!n is asymptotically equal to n!/e",
+            "!n ≈ n!/2",
+            "!n = n!"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 10,
+          "question": "If a fair six-sided die is rolled, what is the probability of obtaining an even number?",
+          "options": [
+            "1/2",
+            "1/3",
+            "2/3",
+            "5/6"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Philosophy",
+      "duration": 10,
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the Socratic Method primarily based on?",
+          "options": [
+            "Empirical observation",
+            "Dialectical questioning and refutation",
+            "Divine revelation",
+            "The scientific method"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 2,
+          "question": "Descartes' cogito ergo sum proves which of the following?",
+          "options": [
+            "Existence of God",
+            "Existence of the external world",
+            "Existence of the thinker",
+            "All knowledge is false"
+          ],
+          "correct": 3
+        },
+        {
+          "id": 3,
+          "question": "Which principle does utilitarianism primarily maximize?",
+          "options": [
+            "Individual rights over utility",
+            "Happiness or well-being for the greatest number",
+            "Virtue of the agent",
+            "Compliance with natural law"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 4,
+          "question": "Plato's Allegory of the Cave aims to illustrate what?",
+          "options": [
+            "The nature of reality vs appearance",
+            "The immortality of the soul",
+            "The forms are accessible only through mathematics",
+            "The necessity of democracy"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 5,
+          "question": "What is functionalism in the philosophy of mind?",
+          "options": [
+            "Mind is a non-physical substance",
+            "Mental states are computational states defined by causal roles",
+            "Mind cannot be studied scientifically",
+            "Mind identical to brain tissue alone"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 6,
+          "question": "The Gettier problem challenges which view of knowledge?",
+          "options": [
+            "Justified true belief is sufficient for knowledge",
+            "Knowledge requires certainty",
+            "Skepticism about external world",
+            "Perception is unreliable"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 7,
+          "question": "Sartre's concept of 'bad faith' refers to which idea?",
+          "options": [
+            "Authentic self-deception to escape freedom",
+            "Fear of death",
+            "Moral relativism",
+            "Nihilism as truth"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 8,
+          "question": "The 'ship of Theseus' thought experiment is used to explore:",
+          "options": [
+            "Free will vs determinism",
+            "Identity over time and object persistence",
+            "Causation",
+            "The mind-body problem"
+          ],
+          "correct": 2
+        },
+        {
+          "id": 9,
+          "question": "John Rawls' 'original position' is used to determine:",
+          "options": [
+            "The just distribution of goods under a veil of ignorance",
+            "The best form of government",
+            "The nature of rights",
+            "The role of religion in the state"
+          ],
+          "correct": 1
+        },
+        {
+          "id": 10,
+          "question": "Kuhn's paradigm shifts describe:",
+          "options": [
+            "Science progresses linearly by accumulation of facts",
+            "Science advances through revolutions involving paradigm shifts",
+            "All scientific theories are equally valid",
+            "Science cannot answer metaphysical questions"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "student_roll": "1001",
+      "test_id": 1,
+      "score": 60,
+      "correct_count": 6,
+      "wrong_count": 4,
+      "date": "2025-10-24T21:23:05.106Z"
+    },
+    {
+      "student_roll": "1005",
+      "test_id": 1,
+      "score": 60,
+      "correct_count": 6,
+      "wrong_count": 4,
+      "date": "2025-11-01T05:10:34.734Z"
+    },
+    {
+      "student_roll": "1007",
+      "test_id": 1,
+      "score": 50,
+      "correct_count": 5,
+      "wrong_count": 5,
+      "date": "2025-11-06T05:51:56.712Z"
+    },
+    {
+      "student_roll": "1001",
+      "test_id": 6,
+      "score": 20,
+      "correct_count": 1,
+      "wrong_count": 4,
+      "date": "2025-11-27T18:52:33.810Z"
+    },
+    {
+      "student_roll": "1008",
+      "test_id": 1,
+      "score": 40,
+      "correct_count": 4,
+      "wrong_count": 6,
+      "date": "2025-12-01T04:44:20.177Z"
+    },
+    {
+      "student_roll": "1011",
+      "test_id": 1,
+      "score": 40,
+      "correct_count": 4,
+      "wrong_count": 6,
+      "date": "2026-01-21T12:55:17.194Z"
+    }
+  ]
+}
